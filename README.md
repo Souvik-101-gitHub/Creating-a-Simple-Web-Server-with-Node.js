@@ -17,10 +17,11 @@ This project is a simple web server built using Node.js http module. It handles 
 
 ## Output
 
-![alt text](404-2.png)
-![alt text](home.png)
-![alt text](about.png)
-![alt text](contact.png)
+<img width="1918" height="600" alt="404" src="https://github.com/user-attachments/assets/3b07d601-2228-4e86-b521-3d91036a8d30" />
+<img width="1918" height="600" alt="home" src="https://github.com/user-attachments/assets/ef0c7256-b28d-49b7-b346-cd24fffcfb7f" />
+<img width="1918" height="600" alt="about" src="https://github.com/user-attachments/assets/f0fca7d3-c657-4726-b751-b50025efbf95" />
+<img width="1918" height="600" alt="contact" src="https://github.com/user-attachments/assets/cea9e345-9746-4c9a-a41d-26fd8d932674" />
+
 ## Features
 
 - Routing using http module
